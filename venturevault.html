@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="VentureVault by Raihan Hasan Sakib — start and grow an online business with free tools, email marketing, funnels and selling online." />
+<link rel="icon" href="data:," />
+<title>VentureVault — Start &amp; Grow Your Online Business</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0a1628;
+    --navy-2:#0f2040;
+    --navy-3:#13294f;
+    --gold:#c9a227;
+    --gold-2:#e6c65a;
+    --gold-soft:#f3e5b8;
+    --paper:#f7f3ea;
+    --ink:#eef1f6;
+    --muted:#b8c2d4;
+    --muted-2:#8fa0b8;
+    --line:rgba(201,162,39,.28);
+    --card:#0f2040;
+    --card-line:rgba(255,255,255,.09);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--navy);
+    color:var(--ink);
+    font-family:"Public Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(700px 340px at 85% -60px, rgba(201,162,39,.18), transparent 60%),
+      linear-gradient(180deg, #0c1a33 0%, var(--navy) 100%);
+    border-bottom:1px solid var(--line);
+    padding:28px 0 44px;
+    text-align:center;
+  }
+  .topbar{
+    display:flex;justify-content:space-between;align-items:center;gap:16px;
+    text-align:left;margin-bottom:42px;
+  }
+  .brand-mini{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+  .brand-mini .v{
+    width:38px;height:38px;border:1.5px solid var(--gold);color:var(--gold-2);
+    display:grid;place-items:center;font-family:"Libre Baskerville", Georgia, serif;font-size:20px;font-weight:700;
+    background:rgba(201,162,39,.08);
+  }
+  .topbar a{font-size:13px;font-weight:600;color:var(--gold-soft);text-decoration:none;padding:10px 4px;min-height:36px;display:inline-flex;align-items:center}
+  .topbar a:hover{text-decoration:underline}
+
+  .eyebrow{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold-2);border:1px solid var(--line);padding:7px 12px;border-radius:999px;background:rgba(201,162,39,.07);
+  }
+  h1{
+    font-family:"Libre Baskerville", Georgia, serif;
+    font-size:clamp(44px, 9vw, 72px);
+    line-height:1.02;margin:18px 0 6px;letter-spacing:-.01em;color:#fff;font-weight:700;
+  }
+  h1 span{color:var(--gold-2)}
+  .tagline{
+    font-size:clamp(18px, 3.4vw, 23px);line-height:1.45;color:var(--paper);
+    max-width:640px;margin:14px auto 0;font-weight:500;
+  }
+  .byline{margin:16px auto 0;color:var(--muted);font-size:15px;max-width:560px}
+  .byline strong{color:#fff}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:52px;padding:13px 22px;border-radius:10px;
+    font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;
+    transition:transform .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-gold{background:var(--gold);color:#141003}
+  .btn-gold:hover{background:var(--gold-2)}
+  .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.28)}
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold-soft)}
+  .btn-light{background:#fff;color:var(--navy)}
+  .btn-light:hover{background:var(--gold-soft)}
+  .hero-note{margin-top:14px;font-size:13px;color:var(--muted-2)}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:44px 0 8px}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2);margin:0 0 8px}
+  h2{font-family:"Libre Baskerville", Georgia, serif;font-size:clamp(26px,5vw,34px);line-height:1.2;margin:0 0 10px;color:#fff}
+  .lead{color:var(--muted);margin:0 0 22px;max-width:640px;font-size:16px}
+
+  .learn-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .learn{
+    background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:20px;
+  }
+  .learn .num{
+    font-family:"Libre Baskerville", Georgia, serif;color:var(--gold);font-size:14px;font-weight:700;
+    display:block;margin-bottom:8px;letter-spacing:.08em;
+  }
+  .learn h3{margin:0 0 6px;font-size:17px;color:#fff;line-height:1.3}
+  .learn p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.55}
+
+  /* Featured tool */
+  .featured{
+    background:linear-gradient(135deg, var(--navy-3), var(--navy-2));
+    border:1px solid var(--line);border-radius:16px;padding:26px;
+    display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;
+  }
+  .featured h3{margin:0 0 6px;font-size:22px;color:#fff;font-family:"Libre Baskerville", Georgia, serif}
+  .featured p{margin:0;color:var(--muted);font-size:15px;max-width:520px}
+  .badge-free{
+    display:inline-block;margin-bottom:10px;background:var(--gold);color:#141003;
+    font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px;
+  }
+  .featured ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+  .featured li{font-size:14.5px;color:var(--paper);padding-left:20px;position:relative}
+  .featured li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+
+  /* Link rows */
+  .link-list{display:grid;gap:12px}
+  .link-row{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    background:var(--card);border:1px solid var(--card-line);border-radius:14px;padding:18px 18px 18px 20px;
+    text-decoration:none;
+  }
+  .link-row:hover{border-color:var(--line)}
+  .link-row .t{font-weight:700;color:#fff;font-size:16px;line-height:1.3}
+  .link-row .d{color:var(--muted);font-size:14px;margin-top:2px;line-height:1.45}
+  .arrow{
+    flex:0 0 auto;width:44px;height:44px;border-radius:999px;border:1px solid var(--line);
+    display:grid;place-items:center;color:var(--gold-2);font-size:19px;background:rgba(201,162,39,.06);
+  }
+
+  .profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .profile-btn{
+    display:flex;align-items:center;justify-content:center;min-height:52px;padding:12px 10px;
+    border-radius:10px;border:1px solid rgba(255,255,255,.2);text-decoration:none;font-weight:700;font-size:15px;color:#fff;text-align:center;
+  }
+  .profile-btn:hover{border-color:var(--gold);color:var(--gold-soft)}
+
+  /* About + disclosure */
+  .about{
+    border-top:1px solid var(--card-line);margin-top:44px;padding-top:28px;
+    display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;
+  }
+  .avatar{
+    width:56px;height:56px;border-radius:999px;background:var(--gold);color:#141003;
+    display:grid;place-items:center;font-family:"Libre Baskerville", Georgia, serif;font-weight:700;font-size:20px;
+  }
+  .about h3{margin:0 0 4px;color:#fff;font-size:18px}
+  .about p{margin:0;color:var(--muted);font-size:15px}
+  .disclosure{
+    margin:28px 0 0;background:rgba(201,162,39,.07);border:1px solid var(--line);
+    border-radius:12px;padding:18px 20px;
+  }
+  .disclosure strong{color:var(--gold-soft);display:block;margin-bottom:4px;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+  .disclosure p{margin:0;color:var(--paper);font-size:14.5px;line-height:1.6}
+
+  footer{padding:30px 0 42px;text-align:center;color:var(--muted-2);font-size:13.5px}
+  footer .gold{color:var(--gold-2);font-weight:700}
+
+  @media (max-width:640px){
+    .learn-grid{grid-template-columns:1fr}
+    .featured{grid-template-columns:1fr}
+    .featured .btn{width:100%}
+    .profile-grid{grid-template-columns:1fr}
+    .hero-ctas .btn{width:100%}
+    .topbar{margin-bottom:30px}
+    .about{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .btn{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand-mini"><span class="v">V</span> VentureVault</div>
+      <a href="#work-with-me">Work with me →</a>
+    </div>
+
+    <span class="eyebrow">Free tools · Email marketing · Funnels</span>
+    <h1>Venture<span>Vault</span></h1>
+    <p class="tagline">Start and grow your online business — without expensive tools or guesswork.</p>
+    <p class="byline">By <strong>Raihan Hasan Sakib</strong>, Digital Marketer from Chattogram, Bangladesh. I share the free tools, email marketing and funnel ideas I use for selling online — in simple, practical steps.</p>
+
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="https://systeme.io/?sa=sa0287997280baf52c42312cf8a5360a7912decc7c" target="_blank" rel="noopener sponsored">Start free with Systeme.io</a>
+      <a class="btn btn-outline" href="https://www.pinterest.com/raiihaansakib/" target="_blank" rel="noopener">Follow on Pinterest</a>
+    </div>
+    <p class="hero-note">New ideas on Pinterest · Online Business Tools board updated regularly</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- WHAT YOU WILL LEARN -->
+  <section aria-labelledby="learn-h">
+    <p class="kicker">Start here</p>
+    <h2 id="learn-h">What you will learn</h2>
+    <p class="lead">No theory for its own sake. Just the building blocks you need to launch something online and make your first sales.</p>
+
+    <div class="learn-grid">
+      <div class="learn">
+        <span class="num">01</span>
+        <h3>Start with free tools</h3>
+        <p>How to set up your business with free plans first — website, pages and email — so you can begin before you spend.</p>
+      </div>
+      <div class="learn">
+        <span class="num">02</span>
+        <h3>Email marketing basics</h3>
+        <p>Build a list, write welcome emails people actually open, and turn subscribers into buyers over time.</p>
+      </div>
+      <div class="learn">
+        <span class="num">03</span>
+        <h3>Sales funnels, simply explained</h3>
+        <p>What a funnel is, how a landing page leads to an offer, and the simple funnel you can copy first.</p>
+      </div>
+      <div class="learn">
+        <span class="num">04</span>
+        <h3>Selling online</h3>
+        <p>Presenting an offer clearly, using social media and Pinterest to get traffic, and following up with customers.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED TOOL -->
+  <section aria-labelledby="tool-h">
+    <p class="kicker">Recommended tool</p>
+    <h2 id="tool-h">One tool to start with</h2>
+    <p class="lead">If you only try one thing from this page, try this. It brings the pieces above together in one place.</p>
+
+    <div class="featured">
+      <div>
+        <span class="badge-free">Free to start</span>
+        <h3>Systeme.io</h3>
+        <p>An all-in-one platform for starting an online business — build pages and funnels, send email marketing, and sell products or courses from one dashboard.</p>
+        <ul>
+          <li>Landing pages &amp; sales funnels</li>
+          <li>Email marketing &amp; automation</li>
+          <li>Sell digital products &amp; courses</li>
+        </ul>
+      </div>
+      <a class="btn btn-gold" href="https://systeme.io/?sa=sa0287997280baf52c42312cf8a5360a7912decc7c" target="_blank" rel="noopener sponsored">Try Systeme.io free →</a>
+    </div>
+  </section>
+
+  <!-- PINTEREST -->
+  <section aria-labelledby="pin-h">
+    <p class="kicker">Follow along</p>
+    <h2 id="pin-h">Ideas on Pinterest</h2>
+    <p class="lead">Short, saveable ideas on online business tools, email marketing and funnels — posted on VentureVault.</p>
+
+    <div class="link-list">
+      <a class="link-row" href="https://www.pinterest.com/raiihaansakib/" target="_blank" rel="noopener">
+        <span>
+          <span class="t">VentureVault on Pinterest</span>
+          <span class="d" style="display:block">Follow the profile for new pins and business ideas.</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="link-row" href="https://www.pinterest.com/raiihaansakib/online-business-tools/" target="_blank" rel="noopener">
+        <span>
+          <span class="t">Online Business Tools — board</span>
+          <span class="d" style="display:block">The board where the tool guides and tips are collected.</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- WORK WITH ME -->
+  <section id="work-with-me" aria-labelledby="work-h">
+    <p class="kicker">Hire me</p>
+    <h2 id="work-h">Work with me</h2>
+    <p class="lead">Need help with your own marketing? I offer Meta Ads, Facebook Page setup and ad copy through these services.</p>
+
+    <div class="link-list">
+      <a class="link-row" href="https://www.fiverr.com/raihan_saib/set-up-and-run-your-facebook-and-instagram-ads-campaign" target="_blank" rel="noopener">
+        <span>
+          <span class="t">Facebook &amp; Instagram Ads — Fiverr</span>
+          <span class="d" style="display:block">Set up and run your Facebook and Instagram ads campaign.</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="link-row" href="https://www.fiverr.com/raihan_saib/create-and-optimize-your-facebook-business-page-professionally" target="_blank" rel="noopener">
+        <span>
+          <span class="t">Facebook Business Page Setup — Fiverr</span>
+          <span class="d" style="display:block">Create and optimize your Facebook business page professionally.</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="link-row" href="https://www.fiverr.com/raihan_saib/write-converting-facebook-ad-copy-and-social-media-captions" target="_blank" rel="noopener">
+        <span>
+          <span class="t">Ad Copy &amp; Captions — Fiverr</span>
+          <span class="d" style="display:block">Facebook ad copy and social media captions written to convert.</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <p class="lead" style="margin-top:22px;margin-bottom:12px">You can also find me here:</p>
+    <div class="profile-grid">
+      <a class="profile-btn" href="https://www.upwork.com/freelancers/~0198f51f0610e4faaa" target="_blank" rel="noopener">Upwork</a>
+      <a class="profile-btn" href="https://contra.com/raihan_sakib_mctjxbz7" target="_blank" rel="noopener">Contra</a>
+      <a class="profile-btn" href="https://www.freelancer.com/u/raihans049" target="_blank" rel="noopener">Freelancer</a>
+    </div>
+
+    <div class="about">
+      <div class="avatar" aria-hidden="true">R</div>
+      <div>
+        <h3>Raihan Hasan Sakib</h3>
+        <p>Digital Marketer based in Chattogram, Bangladesh, with a background in online selling, Meta Ads and looking after customers. VentureVault is where I share what helps people start and grow online.</p>
+      </div>
+    </div>
+
+    <div class="disclosure" role="note">
+      <strong>Affiliate disclosure</strong>
+      <p>Some links on this page are affiliate links. If you sign up or buy through them, I may earn a commission at no extra cost to you. I only link to tools and services listed here because they are relevant to starting and growing an online business.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p><span class="gold">VentureVault</span> · Raihan Hasan Sakib · Chattogram, Bangladesh</p>
+  </footer>
+
+</main>
+</body>
+</html>
